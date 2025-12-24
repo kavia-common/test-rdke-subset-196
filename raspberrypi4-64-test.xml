@@ -27,7 +27,6 @@
     <project groups="layers" name="meta-intel-iot-security" path="intel/meta-intel-iot-security" remote="github" revision="master"/>
     <project groups="layers" name="meta-intel-realsense" path="intel/meta-intel-realsense" remote="github" revision="master"/>
     <project groups="layers" name="meta-openembedded-core" path="openembedded/openembedded-core" remote="github" revision="master"/>
-    <project groups="layers" name="meta-selinux" path="selinux/meta-selinux" remote="github" revision="master"/>
     <project groups="layers" name="meta-swupdate" path="sbabic/meta-swupdate" remote="github" revision="master"/>
     <project groups="layers" name="meta-updater" path="advancedtelematic/meta-updater" remote="github" revision="master"/>
     <project groups="layers" name="meta-java" path="meta-java/meta-java" remote="github" revision="master"/>

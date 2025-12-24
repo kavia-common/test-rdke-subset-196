@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<manifest>
+    <remote fetch="https://github.com/rdkcentral" name="rdkcentral" review="https://github.com/rdkcentral"/>
+    <remote fetch="https://github.com" name="github"/>
+
+    <!-- Core build scripts and support -->
+    <project groups="buildscripts" name="build-scripts" path="scripts" remote="rdkcentral" revision="refs/tags/1.0.1">
+        <annotation name="MANIFEST_EXPORT_PATH" value="MANIFEST_PATH_SCRIPTS"/>
+    </project>
+    <project groups="stacklayering" name="meta-stack-layering-support" path="rdke/common/meta-stack-layering-support" remote="rdkcentral" revision="refs/tags/3.0.1">
+        <annotation name="MANIFEST_EXPORT_PATH" value="MANIFEST_PATH_STACK_LAYERING_SUPPORT"/>
+    </project>
+    <project groups="buildsupport" name="meta-rdk-auxiliary" path="rdke/common/meta-rdk-auxiliary" remote="rdkcentral" revision="refs/tags/1.6.0">
+        <annotation name="MANIFEST_EXPORT_PATH" value="MANIFEST_PATH_RDK_AUXILIARY" />
+    </project>
+
+    <!-- Configuration repos -->
+    <project groups="configs" name="rdke-common-config" path="rdke/configs/common" remote="rdkcentral" revision="refs/tags/1.0.10">
+        <annotation name="MANIFEST_EXPORT_PATH" value="MANIFEST_PATH_COMMON_CONFIG"/>
+    </project>
+    <project groups="configs" name="rdke-stb-config" path="rdke/configs/profile" remote="rdkcentral" revision="refs/tags/1.0.0">
+        <annotation name="MANIFEST_EXPORT_PATH" value="MANIFEST_PATH_PROFILE_CONFIG"/>
+    </project>
+    <project groups="extention" name="meta-oss-common-config" path="rdke/configs/ext" remote="rdkcentral" revision="refs/tags/1.3.1">
+        <annotation name="MANIFEST_EXPORT_PATH" value="MANIFEST_PATH_OSS_EXT"/>
+    </project>
+
+    <!-- Core Yocto layers (these have SRC_URI dependencies) -->
+    <project groups="oe" name="poky" path="rdke/common/poky" remote="rdkcentral" revision="refs/tags/rdk-4.4.1">
+        <annotation name="MANIFEST_EXPORT_PATH" value="MANIFEST_PATH_POKY"/>
+    </project>
+    <project groups="oe" name="meta-openembedded" path="rdke/common/meta-openembedded" remote="rdkcentral" revision="refs/tags/rdk-4.0.0">
+        <annotation name="MANIFEST_EXPORT_PATH" value="MANIFEST_PATH_OPENEMBEDDED"/>
+    </project>
+    <project groups="oe" name="meta-python2" path="rdke/middleware/meta-python2" remote="rdkcentral" revision="refs/tags/rdk-4.0.0">
+        <annotation name="MANIFEST_EXPORT_PATH" value="MANIFEST_PATH_META_PYTHON2" />
+    </project>
+
+    <!-- RDK layers -->
+    <project groups="layers" name="meta-oss-reference-release" path="rdke/common/meta-oss-reference-release" remote="rdkcentral" revision="refs/tags/4.9.0">
+        <annotation name="MANIFEST_EXPORT_PATH" value="MANIFEST_PATH_OSS_RELEASE"/>
+    </project>
+    <project groups="layers" name="meta-rdk-oss-reference" path="rdke/common/meta-rdk-oss-reference" remote="rdkcentral" revision="refs/tags/4.9.0">
+        <annotation name="MANIFEST_EXPORT_PATH" value="MANIFEST_PATH_COMMON_OSS_REFERENCE"/>
+    </project>
+    <project groups="rdk" name="meta-rdk-halif-headers" path="rdke/common/meta-rdk-halif-headers" remote="rdkcentral" revision="refs/tags/3.0.2">
+        <annotation name="MANIFEST_EXPORT_PATH" value="MANIFEST_PATH_RDK_HALIF_HEADERS"/>
+    </project>
+
+    <!-- Additional layers with SRC_URI dependencies (from common Yocto projects) -->
+    <project groups="layers" name="meta-security" path="meta-security" remote="github" revision="master"/>
+    <project groups="layers" name="meta-virtualization" path="Yocto/meta-virtualization" remote="github" revision="master"/>
+    <project groups="layers" name="meta-raspberrypi" path="agherzan/meta-raspberrypi" remote="github" revision="master"/>
+    <project groups="layers" name="meta-selinux" path="selinux/meta-selinux" remote="github" revision="master"/>
+    <project groups="layers" name="meta-networking" path="openembedded/meta-networking" remote="github" revision="master"/>
+    <project groups="layers" name="meta-filesystems" path="openembedded/meta-filesystems" remote="github" revision="master"/>
+    <project groups="layers" name="meta-multimedia" path="openembedded/meta-multimedia" remote="github" revision="master"/>
+    <project groups="layers" name="meta-gnome" path="openembedded/meta-gnome" remote="github" revision="master"/>
+    <project groups="layers" name="meta-xfce" path="openembedded/meta-xfce" remote="github" revision="master"/>
+    <project groups="layers" name="meta-perl" path="openembedded/meta-perl" remote="github" revision="master"/>
+    <project groups="layers" name="meta-python" path="openembedded/meta-python" remote="github" revision="master"/>
+    <project groups="layers" name="meta-webserver" path="openembedded/meta-webserver" remote="github" revision="master"/>
+    <project groups="layers" name="meta-initramfs" path="openembedded/meta-initramfs" remote="github" revision="master"/>
+    <project groups="layers" name="meta-oe" path="openembedded/meta-openembedded" remote="github" revision="master"/>
+
+</manifest>
+

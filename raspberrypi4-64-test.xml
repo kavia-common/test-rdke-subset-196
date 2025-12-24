@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<manifest>
+    <remote fetch="https://github.com/rdkcentral" name="rdkcentral" review="https://github.com/rdkcentral"/>
+    <remote fetch="https://github.com" name="github"/>
+
+    <!-- Include the base middleware manifest -->
+    <include name="rdke-middleware-base.xml"/>
+
+    <!-- Product-specific layers for Raspberry Pi 4 -->
+    <project groups="products" name="meta-product-raspberrypi" path="rdke/product/meta-product-raspberrypi" remote="rdkcentral" revision="206fd0c1e38d2ccf8bfca9c5b0f03ebfc2d412fe">
+        <annotation name="MANIFEST_EXPORT_PATH" value="MANIFEST_PATH_PRODUCT_LAYER"/>
+        <annotation name="MANIFEST_EXPORT_PATH1" value="MANIFEST_IS_OPEN_SOURCE"/>
+    </project>
+    <project groups="release" name="meta-vendor-raspberrypi-release" path="rdke/vendor/meta-vendor-release" remote="rdkcentral" revision="refs/tags/4.9.0">
+        <annotation name="MANIFEST_EXPORT_PATH" value="MANIFEST_PATH_VENDOR_RELEASE" />
+    </project>
+
+    <!-- Additional product-specific repos with SRC_URI dependencies -->
+    <project groups="layers" name="meta-raspberrypi" path="rdke/product/meta-raspberrypi" remote="github" revision="master"/>
+    <project groups="layers" name="meta-bcm" path="openembedded/meta-bcm" remote="github" revision="master"/>
+    <project groups="layers" name="meta-browser" path="OSSystems/meta-browser" remote="github" revision="master"/>
+    <project groups="layers" name="meta-gstreamer1.0" path="OSSystems/meta-gstreamer1.0" remote="github" revision="master"/>
+    <project groups="layers" name="meta-qt5" path="meta-qt5/meta-qt5" remote="github" revision="master"/>
+    <project groups="layers" name="meta-intel" path="intel/meta-intel" remote="github" revision="master"/>
+    <project groups="layers" name="meta-ti" path="ti-silicon/meta-ti" remote="github" revision="master"/>
+    <project groups="layers" name="meta-freescale" path="Freescale/meta-freescale" remote="github" revision="master"/>
+    <project groups="layers" name="meta-intel-iot-security" path="intel/meta-intel-iot-security" remote="github" revision="master"/>
+    <project groups="layers" name="meta-intel-realsense" path="intel/meta-intel-realsense" remote="github" revision="master"/>
+    <project groups="layers" name="meta-openembedded-core" path="openembedded/openembedded-core" remote="github" revision="master"/>
+    <project groups="layers" name="meta-selinux" path="selinux/meta-selinux" remote="github" revision="master"/>
+    <project groups="layers" name="meta-swupdate" path="sbabic/meta-swupdate" remote="github" revision="master"/>
+    <project groups="layers" name="meta-updater" path="advancedtelematic/meta-updater" remote="github" revision="master"/>
+    <project groups="layers" name="meta-java" path="meta-java/meta-java" remote="github" revision="master"/>
+    <project groups="layers" name="meta-iot-cloud" path="intel/meta-iot-cloud" remote="github" revision="master"/>
+    <project groups="layers" name="meta-clang" path="meta-clang/meta-clang" remote="github" revision="master"/>
+    <project groups="layers" name="meta-ros" path="ros/meta-ros" remote="github" revision="master"/>
+    <project groups="layers" name="meta-aws" path="aws/meta-aws" remote="github" revision="master"/>
+    <project groups="layers" name="meta-google" path="google/meta-google" remote="github" revision="master"/>
+    <project groups="layers" name="meta-azure" path="azure/meta-azure" remote="github" revision="master"/>
+
+</manifest>
+
